@@ -18,4 +18,4 @@ CLIENT_TOKEN = AR|2164996104148627|9b8ef0c73d9e44ee0d3c1c586cbca3da
 
 // URL scheme for Meta AI app callback
 // Must match bundle identifier (replace dots with hyphens if needed)
-APP_LINK_URL_SCHEME = openvision
+APP_LINK_URL_SCHEME = openvision 
